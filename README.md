@@ -176,6 +176,13 @@ Auto-updated list of Chromium, Firefox, and Safari (WebKit) binaries for all Pla
   </thead>
   <tbody>
     <tr>
+      <td><code><img src="https://github.com/alrra/browser-logos/blob/main/src/chrome/chrome_24x24.png?raw=true" width="12" height="12" alt="" />&nbsp;160.0.8195.7</code></td>
+      <td>2026-12-04</td>
+      <td align="center">1258</td>
+      <td><a href="https://www.npmjs.com/package/playwright/v/1.66.0-alpha-2026-12-04" target="_blank"><img valign="text-top" src="https://img.shields.io/badge/1.66.0--alpha-lightgrey.svg?style=flat-square" title="1.66.0-alpha-2026-12-04" alt="1.66.0-alpha-2026-12-04"></a></td>
+      <td><a href="https://cdn.playwright.dev/builds/cft/160.0.8195.7/win64/chrome-win64.zip"><code>Windows</code></a> <a href="https://cdn.playwright.dev/builds/cft/160.0.8195.7/mac-x64/chrome-mac-x64.zip"><code>Mac</code></a> <a href="https://cdn.playwright.dev/builds/cft/160.0.8195.7/mac-arm64/chrome-mac-arm64.zip"><code>Mac&nbsp;ARM</code></a> <a href="https://cdn.playwright.dev/builds/cft/160.0.8195.7/linux64/chrome-linux64.zip"><code>Linux</code></a></td>
+    </tr>
+    <tr>
       <td><code><img src="https://github.com/alrra/browser-logos/blob/main/src/chrome/chrome_24x24.png?raw=true" width="12" height="12" alt="" />&nbsp;159.0.8154.33</code></td>
       <td>2026-11-26</td>
       <td align="center">1257</td>

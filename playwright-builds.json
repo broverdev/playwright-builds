@@ -1,5 +1,87 @@
 [
   {
+    "ver": "1.66.0-alpha-2026-12-10",
+    "browsers": {
+      "chromium": "160.0.8195.19 (1259)",
+      "webkit": "27.2 (2405)",
+      "firefox": "162.0 (1586)"
+    },
+    "date": "2026-12-10",
+    "links": {
+      "chromium": {
+        "win": "https://cdn.playwright.dev/builds/cft/160.0.8195.19/win64/chrome-win64.zip",
+        "linux": "https://cdn.playwright.dev/builds/cft/160.0.8195.19/linux64/chrome-linux64.zip",
+        "mac": "https://cdn.playwright.dev/builds/cft/160.0.8195.19/mac-x64/chrome-mac-x64.zip",
+        "mac_arm": "https://cdn.playwright.dev/builds/cft/160.0.8195.19/mac-arm64/chrome-mac-arm64.zip"
+      },
+      "webkit": {
+        "debian_12": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-12.zip",
+        "debian_13": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-13.zip",
+        "debian_12_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-12-arm64.zip",
+        "debian_13_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-13-arm64.zip",
+        "mac_15": "https://cdn.playwright.dev/builds/webkit/2405/webkit-mac-15.zip",
+        "mac_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-mac-15-arm64.zip",
+        "ubuntu_24": "https://cdn.playwright.dev/builds/webkit/2405/webkit-ubuntu-24.04.zip",
+        "ubuntu_24_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-ubuntu-24.04-arm64.zip",
+        "win": "https://cdn.playwright.dev/builds/webkit/2405/webkit-win64.zip"
+      },
+      "firefox": {
+        "win": "https://cdn.playwright.dev/builds/firefox/1586/firefox-win64.zip",
+        "debian_13": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12.zip",
+        "debian_13_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12-arm64.zip",
+        "mac": "https://cdn.playwright.dev/builds/firefox/1586/firefox-mac.zip",
+        "mac_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-mac-arm64.zip",
+        "ubuntu_24": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-24.04.zip",
+        "ubuntu_24_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-24.04-arm64.zip",
+        "debian_12": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12.zip",
+        "debian_12_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12-arm64.zip",
+        "ubuntu_22": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-22.04.zip",
+        "ubuntu_20": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-22.04-arm64.zip"
+      }
+    }
+  },
+  {
+    "ver": "1.66.0-beta-1796839929000",
+    "browsers": {
+      "chromium": "160.0.8195.7 (1258)",
+      "webkit": "27.2 (2405)",
+      "firefox": "162.0 (1586)"
+    },
+    "date": "2026-12-09",
+    "links": {
+      "chromium": {
+        "win": "https://cdn.playwright.dev/builds/cft/160.0.8195.7/win64/chrome-win64.zip",
+        "linux": "https://cdn.playwright.dev/builds/cft/160.0.8195.7/linux64/chrome-linux64.zip",
+        "mac": "https://cdn.playwright.dev/builds/cft/160.0.8195.7/mac-x64/chrome-mac-x64.zip",
+        "mac_arm": "https://cdn.playwright.dev/builds/cft/160.0.8195.7/mac-arm64/chrome-mac-arm64.zip"
+      },
+      "webkit": {
+        "debian_12": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-12.zip",
+        "debian_13": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-13.zip",
+        "debian_12_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-12-arm64.zip",
+        "debian_13_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-debian-13-arm64.zip",
+        "mac_15": "https://cdn.playwright.dev/builds/webkit/2405/webkit-mac-15.zip",
+        "mac_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-mac-15-arm64.zip",
+        "ubuntu_24": "https://cdn.playwright.dev/builds/webkit/2405/webkit-ubuntu-24.04.zip",
+        "ubuntu_24_arm": "https://cdn.playwright.dev/builds/webkit/2405/webkit-ubuntu-24.04-arm64.zip",
+        "win": "https://cdn.playwright.dev/builds/webkit/2405/webkit-win64.zip"
+      },
+      "firefox": {
+        "win": "https://cdn.playwright.dev/builds/firefox/1586/firefox-win64.zip",
+        "debian_13": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12.zip",
+        "debian_13_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12-arm64.zip",
+        "mac": "https://cdn.playwright.dev/builds/firefox/1586/firefox-mac.zip",
+        "mac_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-mac-arm64.zip",
+        "ubuntu_24": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-24.04.zip",
+        "ubuntu_24_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-24.04-arm64.zip",
+        "debian_12": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12.zip",
+        "debian_12_arm": "https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12-arm64.zip",
+        "ubuntu_22": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-22.04.zip",
+        "ubuntu_20": "https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-22.04-arm64.zip"
+      }
+    }
+  },
+  {
     "ver": "1.66.0-alpha-2026-12-09",
     "browsers": {
       "chromium": "160.0.8195.7 (1258)",

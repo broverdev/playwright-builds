@@ -179,7 +179,7 @@ Auto-updated list of Chromium, Firefox, and Safari (WebKit) binaries for all Pla
       <td><code><img src="https://github.com/alrra/browser-logos/blob/main/src/chrome/chrome_24x24.png?raw=true" width="12" height="12" alt="" />&nbsp;160.0.8195.19</code></td>
       <td>2026-12-10</td>
       <td align="center">1259</td>
-      <td><a href="https://www.npmjs.com/package/playwright/v/1.66.0-alpha-2026-12-10" target="_blank"><img valign="text-top" src="https://img.shields.io/badge/1.66.0--alpha-lightgrey.svg?style=flat-square" title="1.66.0-alpha-2026-12-10" alt="1.66.0-alpha-2026-12-10"></a></td>
+      <td><a href="https://www.npmjs.com/package/playwright/v/1.66.0" target="_blank"><img valign="text-top" src="https://img.shields.io/badge/1.66.0-lightgrey.svg?style=flat-square" title="1.66.0" alt="1.66.0"></a></td>
       <td><a href="https://cdn.playwright.dev/builds/cft/160.0.8195.19/win64/chrome-win64.zip"><code>Windows</code></a> <a href="https://cdn.playwright.dev/builds/cft/160.0.8195.19/mac-x64/chrome-mac-x64.zip"><code>Mac</code></a> <a href="https://cdn.playwright.dev/builds/cft/160.0.8195.19/mac-arm64/chrome-mac-arm64.zip"><code>Mac&nbsp;ARM</code></a> <a href="https://cdn.playwright.dev/builds/cft/160.0.8195.19/linux64/chrome-linux64.zip"><code>Linux</code></a></td>
     </tr>
     <tr>
@@ -1117,9 +1117,9 @@ Auto-updated list of Chromium, Firefox, and Safari (WebKit) binaries for all Pla
   <tbody>
     <tr>
       <td><code><img src="https://github.com/alrra/browser-logos/blob/main/src/firefox/firefox_24x24.png?raw=true" width="12" height="12" alt="" />&nbsp;162.0</code></td>
-      <td>2026-12-09</td>
+      <td>2026-12-10</td>
       <td align="center">1586</td>
-      <td><a href="https://www.npmjs.com/package/playwright/v/1.66.0-beta-1796839929000" target="_blank"><img valign="text-top" src="https://img.shields.io/badge/1.66.0--beta-lightgrey.svg?style=flat-square" title="1.66.0-beta-1796839929000" alt="1.66.0-beta-1796839929000"></a></td>
+      <td><a href="https://www.npmjs.com/package/playwright/v/1.66.0" target="_blank"><img valign="text-top" src="https://img.shields.io/badge/1.66.0-lightgrey.svg?style=flat-square" title="1.66.0" alt="1.66.0"></a></td>
       <td><a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-win64.zip"><code>Windows</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-mac.zip"><code>Mac</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-mac-arm64.zip"><code>Mac&nbsp;ARM</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-24.04.zip"><code>Ubuntu&nbsp;24</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-24.04-arm64.zip"><code>Ubuntu&nbsp;24&nbsp;ARM</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-22.04.zip"><code>Ubuntu&nbsp;22</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-ubuntu-22.04-arm64.zip"><code>Ubuntu&nbsp;20</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12.zip"><code>Debian&nbsp;13</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12-arm64.zip"><code>Debian&nbsp;13&nbsp;ARM</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12.zip"><code>Debian&nbsp;12</code></a> <a href="https://cdn.playwright.dev/builds/firefox/1586/firefox-debian-12-arm64.zip"><code>Debian&nbsp;12&nbsp;ARM</code></a></td>
     </tr>
     <tr>
